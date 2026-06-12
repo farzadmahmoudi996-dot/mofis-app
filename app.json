@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "موفیس",
+    "slug": "mofis-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#3b5bdb"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ir.mofis.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3b5bdb"
+      },
+      "package": "ir.mofis.app"
+    }
+  }
+}
